@@ -1,6 +1,25 @@
 ---
 name: arduino-cli
 description: Provides commands and workflows for Arduino CLI. Use when the user wants to create, compile, or upload Arduino sketches, manage boards (list, attach), install/search/list cores (platforms) and libraries, or configure Arduino CLI. Triggers on phrases like "arduino-cli", "compile sketch", "upload arduino", "install arduino core", or "arduino library".
+homepage: https://arduino.github.io/arduino-cli
+metadata:
+  {
+    "arduino-cli":
+      {
+        "emoji": "🤖",
+        "requires": { "bins": ["arduino-cli"]},
+        "install":
+          [
+            {
+              "id": "brew",
+              "kind": "brew",
+              "formula": "arduino-cli",
+              "bins": ["arduino-cli"],
+              "label": "Install arduino-cli (brew)",
+            },
+          ],
+      },
+  }
 ---
 
 # Arduino CLI Skill
